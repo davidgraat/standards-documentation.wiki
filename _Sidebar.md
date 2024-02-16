@@ -1,4 +1,4 @@
-- Developer onboarding
+- [Developer onboarding](https://github.com/davidgraat/standards-documentation/wiki/Developer-Onboarding)
 - Technical Design Standards
   - Design
   - Implementation
