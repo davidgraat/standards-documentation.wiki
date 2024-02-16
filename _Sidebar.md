@@ -1,0 +1,7 @@
+- Developer onboarding
+- Technical Design Standards
+  - Design
+  - Implementation
+- Code standards
+  - SOLID
+  - Design Patterns
